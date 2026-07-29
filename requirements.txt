@@ -1,0 +1,4 @@
+# Core scanner: stdlib only.
+# Optional extras:
+anthropic>=0.40.0   # --ai executive summary
+mcp[cli]>=1.0.0     # MCP server

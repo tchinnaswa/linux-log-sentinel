@@ -1,0 +1,4 @@
+error: out of memory while loading initial ramdisk
+Loading initial ramdisk ...
+Kernel panic - not syncing: VFS: Unable to mount root fs on unknown-block(0,0)
+WARNING: Device for PV Yx31ab-77 not found or rejected by a filter

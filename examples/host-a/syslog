@@ -1,0 +1,6 @@
+Jul 20 08:12:01 wkstn-lab-01 kernel: nvme0n1: p3 size 4194304 extends beyond EOD, enabling native capacity
+Jul 20 08:12:03 wkstn-lab-01 systemd[1]: encryption-agent.service failed with result 'exit-code'.
+Jul 20 08:12:05 wkstn-lab-01 encryption-agent[812]: unable to locate sdspace: /dev/nvme0n1p2
+Jul 20 08:12:09 wkstn-lab-01 adclient[1044]: Unable to locate domain controller for zone LinuxLab
+Jul 20 08:13:15 wkstn-lab-01 curl[2210]: curl: (28) Connection timed out after 30001 ms fetching https://drivers.example-s3.amazonaws.com/kmod-6.8.pkg
+Jul 20 08:13:20 wkstn-lab-01 dhclient[933]: bound to 10.20.30.41 -- renewal in 43200 seconds
